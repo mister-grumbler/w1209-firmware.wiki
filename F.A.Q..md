@@ -22,7 +22,7 @@ The software tool that being used for uploading is [stm8flash](https://github.co
 
 `~/src/stm8flash$ make`
 
-The following  command is not mandatory. You may put it into your local ~/bin and then run it directly or update PATH environment variable.
+The following  command is not mandatory. You may put the compiled binary into your local ~/bin and then run it directly or update PATH environment variable.
 
 `~/src/stm8flash$ sudo make install`
 
