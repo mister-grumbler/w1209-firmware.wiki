@@ -10,3 +10,4 @@ SDCC - [Small Device C Compiler](http://sdcc.sourceforge.net/)
 
 # How to upload?
 It depends on the equipment you have. In my case it is a cheap ST-Link V2 clone which I have bought on Aliexpress market. This USB stick is so spread that you may find a lot of info about it.
+![ST-Link V2 interface connected to W1209 board](https://github.com/mister-grumbler/w1209-firmware/blob/master/st-link_conn_w1209.jpg)
