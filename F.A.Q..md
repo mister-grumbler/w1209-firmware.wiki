@@ -2,3 +2,11 @@
 When you have the [W1209 board](http://www.smartclima.com/digital-thermostat-module-model-xh-w1209.htm) in your hands and realize that this is almost what you need but... It would be better to change its functionality a little bit according to your needs. For example, you need to set delay for the relay action in seconds instead of minutes. And at this point you are facing the fact that to have this little change you have to rewrite whole functionality from the scratch. Would you do it? I suppose not.
 
 The primary target of this project is to have a starting point in your own project. 
+
+# How to build?
+At this moment I can only describe the build environment I've started with. Due to the fact that Ubuntu Linux is the only OS on my workstation, tools that are compatible with Linux have been selected. And of course they are all free of charge. So do not forget to at least mentally say thanks to all peoples who support these projects.
+
+SDCC - [Small Device C Compiler](http://sdcc.sourceforge.net/)
+
+# How to upload?
+It depends on the equipment you have. In my case it is a cheap ST-Link V2 clone which I have bought on Aliexpress market. This USB stick is so spread that you may find a lot of info about it.
