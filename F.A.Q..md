@@ -3,14 +3,21 @@ When you have the [W1209 board](http://www.smartclima.com/digital-thermostat-mod
 
 The primary target of this project is to provide a starting point for anyone who would like to create his own project. 
 
-# How to build?
-At this moment I can only describe the build environment I've started with. Due to the fact that Ubuntu Linux is the only OS on my workstation, tools that are compatible with Linux have been selected. And of course they are all free of charge. So do not forget to at least mentally say thanks to all peoples who support these projects. Personally, I take my hat off with gratitude to people who have spent their time and efforts developing such useful and free software.
+# How to build and upload?
+I believe, there is not a single way to compile C-source into binary image and upload it into STM8 micro-controller. But due to the fact that Ubuntu Linux is the only OS on my workstation, tools that are compatible with Linux have been selected. So at this moment I can only describe the build environment I've started with.
+
+## Tools being used
 
 Compiler - SDCC [Small Device C Compiler](http://sdcc.sourceforge.net/)
 
 IDE - [CodeLite](http://www.codelite.org)
 
-# How to upload?
+And of course this software is free of charge. So do not forget to at least mentally say thanks to all peoples who support these projects. Personally, I take my hat off with gratitude to those who have spent their time and efforts developing such useful and free software.
+
+## Build procedure
+_incomplete paragraph_
+
+## Upload procedure
 It depends on the equipment you have. In my case it is a cheap ST-Link V2 clone which I have bought on Aliexpress market. This USB stick is so spread that you may find a lot of info about it.
 ![ST-Link V2 interface connected to W1209 board](https://github.com/mister-grumbler/w1209-firmware/blob/master/docs/st-link_conn_w1209.jpg)
 
