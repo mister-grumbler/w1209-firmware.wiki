@@ -8,9 +8,19 @@ I believe, there is not a single way to compile C-source into binary image and u
 
 ## Tools being used
 
-Compiler - SDCC [Small Device C Compiler](http://sdcc.sourceforge.net/)
+### mandatory:
 
-IDE - [CodeLite](http://www.codelite.org)
+* Source control - [Git](https://git-scm.com) is a free and open source distributed version control system.
+
+* Build control - [GNU Make](https://www.gnu.org/software/make/) is a tool which controls the generation of executables and other non-source files of a program.
+
+* C Compiler - SDCC [Small Device C Compiler](http://sdcc.sourceforge.net/)
+
+* SWIM upload - [stm8flash](https://github.com/vdudouyt/stm8flash) is a free and opensource tool that's able to communicate through the SWIM interface of ST-LINKs under Linux.
+
+### optional:
+
+* IDE - [CodeLite](http://www.codelite.org)
 
 And of course this software is free of charge. So do not forget to at least mentally say thanks to all peoples who support these projects. Personally, I take my hat off with gratitude to those who have spent their time and efforts developing such useful and free software.
 
