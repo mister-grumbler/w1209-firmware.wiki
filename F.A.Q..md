@@ -60,6 +60,6 @@ Should it be mentioned that in this case you will lose the original firmware? An
 But when you'll try to upload your firmware file at first time, you have to got a error. This is because the flash-memory is locked on factory, more likely, to save intellectual property and prohibit grabbing of original firmware. You can find several different tips on how to unlock this flash memory on the Internet. I found helpful the following one (and this results in erasing all the contents of the flash memory):
 
 
-`~/src/stm8flash$ echo "00 00 ff 00 ff 00 ff 00 ff 00 ff" | xxd -r -p > ./reset_factory_defaults.bin`
+`~/src/stm8flash$ echo "00 00 ff 00 ff 00 ff 00 ff 00 ff" | xxd -r -p > ./reset_flash.bin`
 
-`~/src/stm8flash$ stm8flash -c stlinkv2 -p stm8s103f3 -s opt -w ./reset_factory_defaults.bin`
+`~/src/stm8flash$ stm8flash -c stlinkv2 -p stm8s103f3 -s opt -w ./reset_flash.bin`
