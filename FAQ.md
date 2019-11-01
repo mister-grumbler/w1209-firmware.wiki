@@ -41,6 +41,8 @@ It depends on the equipment you have. In my case it is a cheap ST-Link V2 clone 
 
 The software tool which is being used for uploading is [stm8flash](https://github.com/vdudouyt/stm8flash). Well, yes, you have to build this tool from the source files.
 
+**Make sure you have installed all necessary tools like _pkg-config_, _make_, ... beforehand.**
+
 `~/src$ git clone https://github.com/vdudouyt/stm8flash.git`
 
 `~/src$ cd stm8flash`
